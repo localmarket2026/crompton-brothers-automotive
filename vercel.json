@@ -5,6 +5,9 @@
   "redirects": [
     { "source": "/classic-car-repair-and-maintenance-in-burnaby/", "destination": "/vintage-classic-car-repair-services/", "statusCode": 301 },
     { "source": "/shop/", "destination": "/services/", "statusCode": 301 },
+    { "source": "/cart/", "destination": "/services/", "statusCode": 301 },
+    { "source": "/checkout/", "destination": "/services/", "statusCode": 301 },
+    { "source": "/my-account/", "destination": "/services/", "statusCode": 301 },
     { "source": "/product/rodent-repeller-for-cars-trucks/", "destination": "/rodent-repeller-for-cars-and-trucks/", "statusCode": 301 },
     { "source": "/product-category/pest-control/", "destination": "/burnaby-pest-control-for-cars-and-trucks/", "statusCode": 301 },
     { "source": "/product/sea-foam-additive/", "destination": "/services/burnaby-automotive-maintenance/", "statusCode": 301 },

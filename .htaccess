@@ -5,6 +5,9 @@ RewriteRule ^ https://cromptonbrothers.com%{REQUEST_URI} [R=301,L]
 
 Redirect 301 /classic-car-repair-and-maintenance-in-burnaby/ /vintage-classic-car-repair-services/
 Redirect 301 /shop/ /services/
+Redirect 301 /cart/ /services/
+Redirect 301 /checkout/ /services/
+Redirect 301 /my-account/ /services/
 Redirect 301 /product/rodent-repeller-for-cars-trucks/ /rodent-repeller-for-cars-and-trucks/
 Redirect 301 /product-category/pest-control/ /burnaby-pest-control-for-cars-and-trucks/
 Redirect 301 /product/sea-foam-additive/ /services/burnaby-automotive-maintenance/
